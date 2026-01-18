@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "487187451250",
+    "project_id": "horas-v3-c3ead",
+    "storage_bucket": "horas-v3-c3ead.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:487187451250:android:1d5ef75f3f674aaa85a1eb",
+        "android_client_info": {
+          "package_name": "com.example.meu_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8IY8xK9pWML1Ex7L0DacnKSER17fgsR0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
